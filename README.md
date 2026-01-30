@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Kavishna Parameshwararaj! 👋
 
-<!--
-**Kavishna2004/Kavishna2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Software Engineering Trainee | Full-Stack Developer
+I am a passionate Software Engineering student currently gaining industrial experience as a Trainee at **Unicom TIC**. I love building scalable applications and solving complex logical problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 My Technical Stack:
+- **Languages:** C#, Python, JavaScript, SQL, HTML/CSS
+- **Frameworks:** .NET 8, ASP.NET MVC, Angular, Razor Pages
+- **Architecture:** Clean Architecture, MVC
+- **Databases:** MS SQL Server, SQLite
+
+### 🛠️ Current Focus:
+- 🌱 I’m currently deep-diving into **Clean Architecture & .NET 8**.
+- 🔭 Working on a **Startup Management Project** at Unicom TIC.
+- 🏆 Actively improving my logic on **HackerRank**.
+
+---
+
+### 📫 Let's Connect:
+- **LinkedIn:** [Kavishna Parameshwararaj](https://www.linkedin.com/in/kavishna-parameshwararaj-967824375/)
+- **GitHub:** [Kavishna2004](https://github.com/Kavishna2004)
+
+---
+*“Coding the future, one line at a time.”*
